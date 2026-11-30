@@ -1,0 +1,11 @@
+CustomerID,FirstName,LastName,FullName,City,Country,Address
+C001,Rahul,Sharma,Rahul Sharma,Bengaluru,India,MG Road
+C002,Priya,Reddy,Priya Reddy,Hyderabad,India,Hitech City
+C003,John,Smith,John Smith,New York,USA,5th Avenue
+C004,David,Wilson,David Wilson,London,UK,Oxford Street
+C005,Anita,Patel,Anita Patel,Mumbai,India,Andheri
+C006,Michael,Brown,Michael Brown,Toronto,Canada,King Street
+C007,Sarah,Johnson,Sarah Johnson,Sydney,Australia,George Street
+C008,Arjun,Kumar,Arjun Kumar,Chennai,India,T Nagar
+C009,Emma,Davis,Emma Davis,Chicago,USA,Lake Street
+C010,Kiran,Mehta,Kiran Mehta,Pune,India,Baner Road
