@@ -1,0 +1,9 @@
+TerritoryID,Region,Country,Continent,Location
+T001,South,India,Asia,Bengaluru
+T002,North,India,Asia,Delhi
+T003,West,India,Asia,Mumbai
+T004,East,India,Asia,Kolkata
+T005,California,USA,North America,Los Angeles
+T006,Ontario,Canada,North America,Toronto
+T007,London,UK,Europe,London
+T008,New South Wales,Australia,Oceania,Sydney
